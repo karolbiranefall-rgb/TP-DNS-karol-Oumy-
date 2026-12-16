@@ -8,7 +8,7 @@
 | **Classe** | L3 GLSI |
 | **Module** | Services Réseaux Avancés – Chapitre DNS (suite du TP) |
 | **Enseignant** | Dr. GUEYE |
-| **Binôme** | Karol Birane Fall et Oumy Traoré |
+| **Binôme** | Karol Birane Fall et Khadijatou Oumy Traoré |
 | **Année** | 2026-2027 |
 
 ---
