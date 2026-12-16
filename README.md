@@ -1,6 +1,6 @@
 # Rapport TP – DNS partie 2 : BIND9 primaire et secondaire, Kea, TSIG
 
-**Karol Birane Fall et Oumy Traoré – L3 GLSI – 16 décembre 2026**
+**Karol Birane Fall et Khadijatou Oumy Traoré – L3 GLSI – 16 décembre 2026**
 
 | | |
 |---|---|
